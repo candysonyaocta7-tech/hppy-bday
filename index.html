@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Her Special Day</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <p class="small-title">
+            ✦ MENGHITUNG HARI ✦
+        </p>
+
+        <h1>
+            Her Special Day
+        </h1>
+
+        <h2>
+            is Coming
+        </h2>
+
+        <p class="subtitle">
+            Sesuatu yang indah sedang menunggu untukmu ♡
+        </p>
+
+
+        <!-- COUNTDOWN -->
+
+        <div class="countdown">
+
+            <div class="time-box">
+                <span id="days">00</span>
+                <small>HARI</small>
+            </div>
+
+            <div class="time-box">
+                <span id="hours">00</span>
+                <small>JAM</small>
+            </div>
+
+            <div class="time-box">
+                <span id="minutes">00</span>
+                <small>MENIT</small>
+            </div>
+
+            <div class="time-box">
+                <span id="seconds">10</span>
+                <small>DETIK</small>
+            </div>
+
+        </div>
+
+
+        <!-- TOMBOL -->
+
+        <button id="giftButton" disabled>
+            ♡ WAIT FOR THE GIFT ♡
+        </button>
+
+    </div>
+
+    <!-- =========================
+     HALAMAN FOTO
+========================= -->
+
+<div id="photoPage">
+
+    <p class="photo-small">
+        ✦ A LITTLE SURPRISE FOR YOU ✦
+    </p>
+
+    <h1 class="photo-title">
+        Little Moments
+    </h1>
+
+    <p class="photo-subtitle">
+        some memories that mean a little more ♡
+    </p>
+
+
+    <div class="photo-gallery">
+
+        <div class="polaroid photo1">
+            <img src="IMG_4829.jpeg.jpeg" alt="Moment 1">
+        </div>
+
+        <div class="polaroid photo2">
+            <img src="IMG_4839.jpeg.jpeg" alt="Moment 2">
+        </div>
+
+        <div class="polaroid photo3">
+            <img src="IMG_4831.jpeg.jpeg" alt="Moment 3">
+        </div>
+
+        <div class="polaroid photo4">
+            <img src="IMG_4832.jpeg.jpeg" alt="Moment 4">
+        </div>
+
+        <div class="polaroid photo5">
+            <img src="IMG_4833.jpeg.jpeg" alt="Moment 5">
+        </div>
+
+        <div class="polaroid photo6">
+            <img src="IMG_4834.jpeg.jpeg" alt="Moment 6">
+        </div>
+
+    </div>
+
+
+    <button id="watchButton">
+        ♡ WATCH VIDEO ♡
+    </button>
+
+</div>
+
+<!-- =========================
+     VIDEO PAGE
+========================= -->
+
+<div id="videoPage">
+
+    <p class="video-small">
+        ✦ A SPECIAL LITTLE MOMENT ✦
+    </p>
+
+    <h1 class="video-title">
+        A Moment For You
+    </h1>
+
+    <p class="video-subtitle">
+        a little video made just for you ♡
+    </p>
+
+
+    <!-- VIDEO -->
+
+    <div class="video-container">
+
+        <video
+            id="birthdayVideo"
+            controls
+            playsinline
+            preload="metadata">
+
+            <source
+                src="WhatsApp Video 2026-08-31 at 8.19.36 PM.mp4"
+                type="video/mp4">
+
+            Browser kamu tidak mendukung video.
+        </video>
+
+        <div id="videoFallback" class="video-fallback">
+            ♡ A little surprise for you ♡
+        </div>
+
+    </div>
+
+
+    <!-- BIRTHDAY WISHES -->
+
+    <p class="wishes-label">
+        ✦ BIRTHDAY WISHES ✦
+    </p>
+
+    <p class="wishes">
+        May this year bring you
+        more happiness, beautiful moments,
+        and everything your heart wishes for. ♡
+    </p>
+
+
+    <button id="backToPhotos">
+        ♡ BACK TO MEMORIES ♡
+    </button>
+
+    <button id="readLetterButton">
+        ♡ READ LETTER ♡
+    </button>
+
+
+</div>
+
+<div id="letterPage">
+
+    <div class="letter-card">
+
+        <img
+            class="letter-photo"
+            src="IMG_4330.jpeg.jpeg"
+            alt="Birthday letter photo">
+
+        <div class="letter-text">
+            <p class="letter-title">Happy birthday, sayang ♡</p>
+
+            <p>
+                Semoga di usia yang baru, kamu bisa menemukan<br>
+                lebih banyak hal yang membuatmu tenang,<br>
+                lebih banyak alasan untuk tersenyum,<br>
+                dan lebih banyak hari yang terasa ringan.
+            </p>
+
+            <p>
+                Semoga semesta selalu meluk ramah diri kamu,<br>
+                di setiap langkah yang kamu pilih,<br>
+                di setiap hal yang sedang kamu usahakan,<br>
+                dan di hari-hari yang mungkin nggak selalu mudah.
+            </p>
+
+            <p>
+                Nggak harus selalu punya semuanya,<br>
+                nggak harus selalu baik-baik saja.<br>
+                Semoga kamu tetap punya cukup ruang<br>
+                untuk beristirahat, bertumbuh,<br>
+                dan menjadi diri kamu sendiri.
+            </p>
+
+            <p>
+                I hope this year is kind to you.<br>
+                Happy 19th, ya. ♡
+            </p>
+        </div>
+
+    </div>
+
+    <button id="backToVideoButton">
+        ♡ BACK TO VIDEO ♡
+    </button>
+
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
